@@ -1,0 +1,9 @@
+llm_parameters:
+  temperature: 0.2
+  max_tokens: 512
+  top_p: 0.9
+
+vector_db_parameters:
+  collection_name: "retail_policies"
+  distance_metric: "cosine"
+  vector_size: 384
